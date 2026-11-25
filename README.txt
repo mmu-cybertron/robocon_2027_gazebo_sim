@@ -1,6 +1,9 @@
 first source the ros 2 file with 
 source /opt/ros/jazzy/setup.bash
 
+Install the project's dependencies
+`rosdep install -i --from-path src --rosdistro $ROS_DISTRO -y`
+
 you may have to build the folder first with colcon
 colcon build --symlink-install
 
