@@ -31,14 +31,14 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <uri>file:///home/jun/Desktop/nav2_test/src/nav2_test/world/robocon2027_level1_only.dae</uri>
+              <uri>robocon2027_level1_only.dae</uri>
             </mesh>
           </geometry>
         </visual>
         <collision name='collision'>
           <geometry>
             <mesh>
-              <uri>file:///home/jun/Desktop/nav2_test/src/nav2_test/world/robocon2027_level1_only.dae</uri>
+              <uri>robocon2027_level1_only.dae</uri>
             </mesh>
           </geometry>
         </collision>
