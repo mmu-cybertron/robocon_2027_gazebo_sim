@@ -40,9 +40,9 @@ def generate_launch_description():
     )
 
     declare_x_cmd = DeclareLaunchArgument('x', default_value='0.0')
-    declare_y_cmd = DeclareLaunchArgument('y', default_value='0.0')
+    declare_y_cmd = DeclareLaunchArgument('y', default_value='-4.7')
     declare_z_cmd = DeclareLaunchArgument('z', default_value='0.1')
-    declare_yaw_cmd = DeclareLaunchArgument('R', default_value='0.0')
+    declare_yaw_cmd = DeclareLaunchArgument('R', default_value='1.5708')
 
     declare_rviz_config_cmd = DeclareLaunchArgument(
         'rvizconfig', default_value=default_rviz_path, description='Path to RViz config file'
