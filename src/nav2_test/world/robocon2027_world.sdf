@@ -31,14 +31,14 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <uri>robocon2027.dae</uri>
+              <uri>robocon2027_gamefield_v1.1.obj</uri>
             </mesh>
           </geometry>
         </visual>
         <collision name='collision'>
           <geometry>
             <mesh>
-              <uri>robocon2027.dae</uri>
+              <uri>robocon2027_gamefield_v1.1.obj</uri>
             </mesh>
           </geometry>
         </collision>
