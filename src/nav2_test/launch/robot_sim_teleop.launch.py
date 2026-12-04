@@ -41,8 +41,8 @@ def generate_launch_description():
         'world', default_value=default_world_path, description='Path to SDF world file'
     )
 
-    declare_x_cmd = DeclareLaunchArgument('x', default_value='0.0')
-    declare_y_cmd = DeclareLaunchArgument('y', default_value='-4.7')
+    declare_x_cmd = DeclareLaunchArgument('x', default_value='-5.14')
+    declare_y_cmd = DeclareLaunchArgument('y', default_value='-5.14')
     declare_z_cmd = DeclareLaunchArgument('z', default_value='0.1')
     declare_yaw_cmd = DeclareLaunchArgument('R', default_value='1.5708')
 
